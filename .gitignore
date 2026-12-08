@@ -1,0 +1,22 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+credentials.json
+secrets.*
+*.pem
+*.key
+
+# Local configuration
+application-local.properties
+
+# Build and dependencies
+target/
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
